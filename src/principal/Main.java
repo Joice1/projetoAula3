@@ -7,6 +7,6 @@ public class Main {
 		var funcionarioController = new controllers.FuncionarioController();
 		
 		funcionarioController.cadastrarFuncionario();
-	}
 
+}
 }

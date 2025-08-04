@@ -1,5 +1,6 @@
 package entities;
 
+import java.time.LocalDate;
 import java.util.UUID;
 
 public class Funcionario {
@@ -7,7 +8,7 @@ public class Funcionario {
 	private UUID id;
 	private String nome;
 	private String cpf;
-	private String dataAdmissao;
+	private LocalDate dataAdmissao;
 	private Endereco endereco;
 
 	public UUID getId() {
@@ -34,11 +35,11 @@ public class Funcionario {
 		this.cpf = cpf;
 	}
 
-	public String getDataAdmissao() {
+	public LocalDate getDataAdmissao() {
 		return dataAdmissao;
 	}
 
-	public void setDataAdmissao(String dataAdmissao) {
+	public void setDataAdmissao(LocalDate dataAdmissao) {
 		this.dataAdmissao = dataAdmissao;
 
 	}

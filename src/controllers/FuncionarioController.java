@@ -30,7 +30,8 @@ public class FuncionarioController {
 		System.out.print("Digite a data de admissão do funcionário (dd/mm/yyyy):");
 		var input = scanner.nextLine();
 		var dataAdmissao = LocalDate.parse(input, DateTimeFormatter.ofPattern("dd/MM/yyyy"));
-
+		funcionario.setDataAdmissao(dataAdmissao);
+		
 		System.out.println("Entre com a logradouro do endereço:");
 		funcionario.getEndereco().setLogradouro(scanner.nextLine());
 		System.out.println("Entre com o número do endereço:");
@@ -46,7 +47,8 @@ public class FuncionarioController {
 		System.out.println("Entre com o CEP do endereço:");
 		funcionario.getEndereco().setCep(scanner.nextLine());
 
-		System.out.println("\nFuncionário cadastrado com sucesso!");
+		var funcionarioRepository = new repositories.FuncionarioRepository();
+		funcionarioRepository.inserir(funcionario);
 
 		scanner.close();
 	}
